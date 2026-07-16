@@ -1,6 +1,6 @@
 # Bombs Away! V1
 
-[![Bombs Away key art](public/assets/backyard-lab/welcome-key-art-v4.png)](https://borisgiller.com/play/bombs-away/)
+[![Bombs Away V1 intro screen with logo and campaign controls](docs/readme-intro-v1.png)](https://borisgiller.com/play/bombs-away/)
 
 **A webcam-controlled backyard balloon-defense game.** Move your head to shift the world beneath a fixed sight, then fire with a deliberate blink, mouth gesture, or voice cue.
 
