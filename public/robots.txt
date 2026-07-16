@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /control-lab/
+Disallow: /play/bombs-away/control-lab/
+Disallow: /artboard/
+Disallow: /soundboard/
